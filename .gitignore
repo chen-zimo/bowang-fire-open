@@ -1,0 +1,33 @@
+# Installed dependencies and generated builds
+/node_modules/
+/.next/
+/.vinext/
+/coverage/
+/dist/
+/out/
+/public/pdfjs/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local credentials and private runtime data
+.env*
+!.env.example
+.dev.vars*
+/.openai/
+/.wrangler/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pem
+*.key
+
+# Temporary exports and local reports
+/output/
+/outputs/
+/tmp/
+/work/
+*.zip
+*.tar.gz
+*.log
+.DS_Store

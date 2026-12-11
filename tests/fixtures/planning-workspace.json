@@ -1,0 +1,109 @@
+{
+  "document": "虚构样本。组织一次邻里桌游试玩，提前整理 40 张规则卡，并给 12 个游戏盒贴上编号。活动开始前完成一次接待试跑。",
+  "analyzedDocument": "虚构样本。组织一次邻里桌游试玩，提前整理 40 张规则卡，并给 12 个游戏盒贴上编号。活动开始前完成一次接待试跑。",
+  "messages": [
+    {
+      "id": "fixture-assistant",
+      "role": "assistant",
+      "content": "建议先完成活动物料，再试跑签到与借还。"
+    }
+  ],
+  "questions": [],
+  "draft": {
+    "plan": {
+      "name": "邻里桌游试玩周（虚构测试样本）",
+      "start": "2024-04-01",
+      "end": "2024-05-12",
+      "description": "为虚构的邻里活动整理游戏说明、标记游戏盒，并试跑接待流程。"
+    },
+    "goals": [
+      {
+        "tempId": "instructions",
+        "existingGoalId": "instructions",
+        "name": "整理规则卡",
+        "target": 40,
+        "unit": "张",
+        "importance": 5,
+        "difficulty": 4,
+        "weight": 45,
+        "color": "#5274df",
+        "measurementMode": "quantity",
+        "estimatedHours": 10,
+        "currentProgress": 12.5,
+        "deadline": "2024-05-12",
+        "rationale": "按准备时长和流程的重要程度估算。",
+        "confidence": "中"
+      },
+      {
+        "tempId": "labels",
+        "existingGoalId": "labels",
+        "name": "标记游戏盒",
+        "target": 12,
+        "unit": "个",
+        "importance": 3,
+        "difficulty": 2,
+        "weight": 30,
+        "color": "#60b85e",
+        "measurementMode": "quantity",
+        "estimatedHours": 5,
+        "currentProgress": 8.3,
+        "deadline": "2024-05-12",
+        "rationale": "按准备时长和流程的重要程度估算。",
+        "confidence": "中"
+      },
+      {
+        "tempId": "welcome",
+        "existingGoalId": null,
+        "name": "完善接待流程",
+        "target": 100,
+        "unit": "%",
+        "importance": 4,
+        "difficulty": 3,
+        "weight": 25,
+        "color": "#ff684f",
+        "measurementMode": "judgment",
+        "estimatedHours": 6,
+        "currentProgress": 0,
+        "deadline": "2024-05-12",
+        "rationale": "按准备时长和流程的重要程度估算。",
+        "confidence": "中"
+      }
+    ],
+    "phases": [
+      {
+        "tempId": "prepare",
+        "existingPhaseId": "prepare",
+        "parentTempId": null,
+        "name": "准备物料",
+        "start": "2024-04-01",
+        "end": "2024-04-14",
+        "targetShare": 35,
+        "goal": "整理易懂的说明卡和有编号的游戏盒。"
+      },
+      {
+        "tempId": "first-pass",
+        "existingPhaseId": null,
+        "parentTempId": "prepare",
+        "name": "第一轮整理",
+        "start": "2024-04-01",
+        "end": "2024-04-07",
+        "targetShare": 18,
+        "goal": "选出可试玩的游戏，并确定标记方式。"
+      },
+      {
+        "tempId": "trial",
+        "existingPhaseId": null,
+        "parentTempId": null,
+        "name": "现场试跑",
+        "start": "2024-04-15",
+        "end": "2024-05-12",
+        "targetShare": 65,
+        "goal": "用一轮模拟活动检验借还、签到和人员引导。"
+      }
+    ],
+    "notes": [
+      "开场前应保留一次试跑时间。"
+    ]
+  },
+  "appliedAt": null
+}
